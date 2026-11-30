@@ -57,7 +57,7 @@ export function paginaAula(id, ctx) {
     }
     return `<div class="arremate-fim">
         <span class="selo-ouro">${icone('tesoura', 44)}</span>
-        <h1 tabindex="-1">Aula arrematada</h1>
+        <h1 tabindex="-1">Aula concluída</h1>
       </div>
       <div class="pilha">${corpo}${acao}
       ${e.tipo !== 'guia' ? `<a class="botao botao-contorno" href="#${voltarTrilha}">Voltar para a trilha</a>` : ''}
