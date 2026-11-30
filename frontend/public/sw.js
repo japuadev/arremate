@@ -1,5 +1,5 @@
 // Guarda o app no aparelho depois da primeira visita, para abrir sem internet.
-const CACHE = 'arremate-v1';
+const CACHE = 'travete-v1';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));

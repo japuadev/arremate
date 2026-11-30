@@ -1,4 +1,4 @@
-# Front-end do Arremate
+# Front-end do Travete
 
 JavaScript puro com módulos ES. O Vite serve o app em desenvolvimento e gera os arquivos finais.
 

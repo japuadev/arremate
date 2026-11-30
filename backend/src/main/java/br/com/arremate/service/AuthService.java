@@ -48,7 +48,7 @@ public class AuthService {
         codigoRepository.save(new CodigoAcesso(telefone, codigo, MINUTOS_VALIDADE_CODIGO));
 
         // Envio de SMS simulado: o código aparece no console do servidor.
-        log.info("SMS simulado para {}: seu código do Arremate é {}", telefone, codigo);
+        log.info("SMS simulado para {}: seu código do Travete é {}", telefone, codigo);
         return telefone;
     }
 

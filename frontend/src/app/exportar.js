@@ -87,7 +87,7 @@ function abaResumo(caixa, linhasCaixa, perfil) {
     larguras: [26, 16, 16, 16, 14],
     linhas: [
       [{ v: perfil.negocio || 'Meu negócio', s: 'titulo' }],
-      [{ v: 'Controle do negócio feito com o Arremate. Os valores vêm da aba Caixa e se atualizam sozinhos.', s: 'nota' }],
+      [{ v: 'Controle do negócio feito com o Travete. Os valores vêm da aba Caixa e se atualizam sozinhos.', s: 'nota' }],
       [],
       [{ v: 'Mês a mês', s: 'subtitulo' }],
       cab(['Mês', 'Entrou', 'Saiu', 'Sobrou', 'Sobra / entrada']),
@@ -214,7 +214,7 @@ export function montarControle(estado, abaAtiva = 'Resumo') {
     abaPedidos(estado.planilhas.pedidos),
     abaPreco(estado.calculos?.preco),
   ];
-  return gerarXlsx(abas, { ativa: Math.max(0, ABAS.indexOf(abaAtiva)), titulo: `Controle do negócio - ${estado.perfil.negocio || 'Arremate'}` });
+  return gerarXlsx(abas, { ativa: Math.max(0, ABAS.indexOf(abaAtiva)), titulo: `Controle do negócio - ${estado.perfil.negocio || 'Travete'}` });
 }
 
 export function baixarControle(estado, abaAtiva) {

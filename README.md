@@ -1,4 +1,4 @@
-# Arremate
+# Travete
 
 Aplicativo de letramento digital prático para pequenos empreendedores de confecções do Agreste pernambucano. Projeto Integrador 2026.2, ADS, Faculdade Senac Pernambuco. Tema: Digitalizando o Agreste Têxtil.
 
@@ -30,7 +30,7 @@ Outros comandos, dentro de `frontend/`:
 
 - `npm test`: testa os comandos de voz, as contas do caixa e a IA da Ajuda (validação e proteção de dados).
 - `npm run build`: gera a versão de produção em `dist/`.
-- `npm run prototipo`: atualiza `prototipo/arremate-prototipo.html`.
+- `npm run prototipo`: atualiza `prototipo/travete-prototipo.html`.
 
 ## Rodar o back-end
 

@@ -1,4 +1,4 @@
-# Back-end do Arremate
+# Back-end do Travete
 
 API REST em **Java 17 + Spring Boot 4**, com banco **H2** e migrations **Flyway**. Segue a organização do projeto de referência `japuadev/demo3`.
 

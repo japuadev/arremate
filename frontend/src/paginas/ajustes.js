@@ -48,7 +48,7 @@ export function paginaAjustes(ctx) {
       raiz.querySelectorAll('[data-escala]').forEach((b) => b.addEventListener('click', () => { atualizarPreferencias({ escala: Number(b.dataset.escala) }); ctx.atualizar(); }));
       raiz.querySelectorAll('[data-velocidade]').forEach((b) => b.addEventListener('click', () => { atualizarPreferencias({ velocidade: Number(b.dataset.velocidade) }); ctx.atualizar(); }));
       raiz.querySelector('[data-sozinho]').addEventListener('change', (e) => atualizarPreferencias({ lerSozinho: e.target.checked }));
-      raiz.querySelector('[data-testar]').addEventListener('click', () => falar('Esta é a voz do Arremate.'));
+      raiz.querySelector('[data-testar]').addEventListener('click', () => falar('Esta é a voz do Travete.'));
       raiz.querySelector('[data-form]').addEventListener('submit', (e) => {
         e.preventDefault();
         atualizarPerfil({

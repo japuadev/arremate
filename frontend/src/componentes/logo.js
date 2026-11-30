@@ -1,4 +1,4 @@
-// Logo do Arremate: o botão de costura dourado (o mesmo do ícone do app) e o nome em Lexend.
+// Logo do Travete: o botão de costura dourado (o mesmo do ícone do app) e o nome em Lexend.
 // clara = true para fundo índigo (letras brancas).
 const BOTAO = `<svg class="logo-botao" viewBox="106 106 300 300" aria-hidden="true">
   <circle cx="256" cy="256" r="150" fill="#E0A526"/>
@@ -7,5 +7,5 @@ const BOTAO = `<svg class="logo-botao" viewBox="106 106 300 300" aria-hidden="tr
 </svg>`;
 
 export function logo({ clara = false } = {}) {
-  return `<span class="logo ${clara ? 'logo-clara' : ''}">${BOTAO}<span class="logo-nome">Arremate</span></span>`;
+  return `<span class="logo ${clara ? 'logo-clara' : ''}">${BOTAO}<span class="logo-nome">Travete</span></span>`;
 }

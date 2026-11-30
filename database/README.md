@@ -1,4 +1,4 @@
-# Banco de dados do Arremate
+# Banco de dados do Travete
 
 O banco é criado e atualizado pelo **Flyway**, junto com o back-end. Os scripts SQL ficam dentro do projeto Java:
 

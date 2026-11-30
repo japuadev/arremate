@@ -79,7 +79,7 @@ const ESCOPO = ['pix', 'boleto', 'banco', 'conta', 'cartao', 'golpe', 'golpista'
   'celular', 'whatsapp', 'zap', 'mensagem', 'aplicativo', 'app', 'internet', 'planilha', 'caixa', 'estoque', 'pedido', 'cliente', 'venda', 'vendi',
   'dinheiro', 'pagamento', 'paguei', 'transferi', 'cobranca', 'comprovante', 'negocio', 'loja', 'fornecedor', 'maquininha', 'emprestimo'];
 
-export const RECUSA = 'Desculpe, com esse assunto o Arremate não consegue ajudar. Posso ajudar com golpes, Pix, boleto, MEI, banco, planilhas e WhatsApp.';
+export const RECUSA = 'Desculpe, com esse assunto o Travete não consegue ajudar. Posso ajudar com golpes, Pix, boleto, MEI, banco, planilhas e WhatsApp.';
 export const PASSOS_GERAIS = [
   { texto: 'Respire. Quem tem pressa é o golpista, não você.', outroJeito: 'Pare um pouco antes de pagar ou clicar em qualquer coisa. Pressa é o sinal mais comum de golpe.' },
   { texto: 'Não passe senha, código ou foto de documento para ninguém.', outroJeito: 'Nem para quem diz ser do banco ou do governo. Eles não pedem isso por mensagem.' },

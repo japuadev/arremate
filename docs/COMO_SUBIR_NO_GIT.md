@@ -1,4 +1,4 @@
-# Como subir o Arremate no GitHub
+# Como subir o Travete no GitHub
 
 ## 1. Preparar
 
@@ -23,7 +23,7 @@ Dentro da pasta `arremate`:
 ```bash
 git init -b main
 git add .
-git commit -m "Estrutura inicial e front-end do Arremate"
+git commit -m "Estrutura inicial e front-end do Travete"
 git remote add origin https://github.com/SEU-USUARIO/arremate.git
 git push -u origin main
 ```

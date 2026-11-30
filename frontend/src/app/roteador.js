@@ -173,7 +173,7 @@ export function desenhar({ focar = false } = {}) {
   const marca = `${rotaAtual}|${raiz.querySelector('.passos-texto')?.textContent}|${raiz.querySelector('h1')?.textContent}`;
   if (estado.preferencias.lerSozinho && marca !== ultimaTela) setTimeout(() => ouvirTela(lerPagina()), 350);
   ultimaTela = marca;
-  document.title = p.titulo ? `${p.titulo} | Arremate` : 'Arremate';
+  document.title = p.titulo ? `${p.titulo} | Travete` : 'Travete';
 }
 
 export function iniciarRoteador(elemento) {
